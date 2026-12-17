@@ -1,0 +1,17 @@
+**/.git
+**/.idea
+**/.vscode
+**/node_modules
+**/dist
+**/.gradle
+**/.gradle-user-home
+**/build
+**/out
+**/bin
+**/.kotlin
+**/docs
+**/*.md
+!infra/README.md
+backend/problems
+backend/scripts
+frontend/.env

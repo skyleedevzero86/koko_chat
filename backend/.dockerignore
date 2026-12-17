@@ -1,0 +1,14 @@
+.gradle
+.gradle-user-home
+.idea
+.kotlin
+bin
+build
+out
+docs
+problems
+scripts
+*.md
+.git
+.gitignore
+.gitattributes

@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ko-chat-config
+  namespace: ko-chat
+  labels:
+    app.kubernetes.io/part-of: ko-chat
+data:
+  SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/kochat?useSSL=false&useUnicode=true&serverTimezone=Asia/Seoul&allowPublicKeyRetrieval=true
+  SPRING_DATASOURCE_USERNAME: kochat
+  SPRING_DATA_REDIS_HOST: redis
+  SPRING_DATA_REDIS_PORT: "6379"
+  APP_MINIO_ENABLED: "true"
+  APP_MINIO_ENDPOINT: http://minio:9000
+  APP_MINIO_BUCKET: ko-chat
+  APP_KAFKA_ENABLED: "true"
+  APP_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+  APP_WEBMEDIA_API_URL: http://srs:1985
+  APP_WEBMEDIA_STREAM_URL: webrtc://localhost
+  APP_MILVUS_ENABLED: "false"
+  APP_ADMIN_BOOTSTRAP_ENABLED: "true"
+  SRS_CANDIDATE: "127.0.0.1"
